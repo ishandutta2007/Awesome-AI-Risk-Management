@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global AI governance, risk, and compliance (AI GRC) and model risk management market is estimated at **$1.5B–$2.5B+ in 2026–2027**, growing rapidly at 30%+ CAGR as enterprises operationalize the EU AI Act, NIST AI RMF, and ISO/IEC 42001. The sector is **moderately fragmented** with active M&A consolidation—major cybersecurity and GRC incumbents (IBM, Zscaler, Palo Alto Networks, F5, AuditBoard) compete alongside specialized venture-backed startups rather than a single winner-take-all leader.
+
 ## SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |

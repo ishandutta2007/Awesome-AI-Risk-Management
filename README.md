@@ -28,23 +28,21 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted AI Risk Management Platforms](#️-saas--hosted-ai-risk-management-platforms)
+- [🛠️ Open-Source AI Risk Management Projects](#️-open-source-ai-risk-management-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global AI governance, risk, and compliance (AI GRC) and model risk management market is estimated at **$1.5B–$2.5B+ in 2026–2027**, growing rapidly at 30%+ CAGR as enterprises operationalize the EU AI Act, NIST AI RMF, and ISO/IEC 42001. The sector is **moderately fragmented** with active M&A consolidation—major cybersecurity and GRC incumbents (IBM, Zscaler, Palo Alto Networks, F5, AuditBoard) compete alongside specialized venture-backed startups rather than a single winner-take-all leader.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted AI Risk Management Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -61,7 +59,7 @@ The global AI governance, risk, and compliance (AI GRC) and model risk managemen
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source AI Risk Management Projects
 
 - **[MLflow Model Registry](https://github.com/mlflow/mlflow)** [![GitHub stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
   Open-source MLOps registry serving as a central AI model inventory with version lineage, alias-based approval gates, evaluation artifact logging, and audit metadata.
@@ -126,7 +124,7 @@ The global AI governance, risk, and compliance (AI GRC) and model risk managemen
 - **[VerifyML](https://github.com/cylynx/verifyml)** [![GitHub stars](https://img.shields.io/github/stars/cylynx/verifyml?style=social&color=white)](https://github.com/cylynx/verifyml/stargazers)  
   Open-source model risk governance framework extending Google's Model Card Toolkit with automated fairness, explainability, and compliance tests inside CI/CD pipelines.
 
-### Additional Strong Open-Source Options
+### 🌟 Additional Strong Open-Source Options
 
 - **[Google Model Card Toolkit](https://github.com/tensorflow/model-card-toolkit)** [![GitHub stars](https://img.shields.io/github/stars/tensorflow/model-card-toolkit?style=social&color=white)](https://github.com/tensorflow/model-card-toolkit/stargazers) for automating standardized model card generation with dataset and fairness metrics.
 - **[Dalex](https://github.com/ModelOriented/DALEX)** [![GitHub stars](https://img.shields.io/github/stars/ModelOriented/DALEX?style=social&color=white)](https://github.com/ModelOriented/DALEX/stargazers) for model-agnostic explainability, fairness auditing, and interactive model risk exploration in Python and R.
@@ -138,7 +136,7 @@ The global AI governance, risk, and compliance (AI GRC) and model risk managemen
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -156,7 +154,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 

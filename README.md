@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Zscaler AI Risk Management (Zero Trust Exchange)](https://zscaler.com)**  
-
-  Enterprise AI visibility and risk management platform that discovers shadow AI usage, scores generative AI application risk, enforces real-time DLP/access controls, and audits compliance posture.
-
-
-
-- **[Holistic AI](https://holisticai.com)**  
-
-  Enterprise AI governance, risk, and compliance (AI GRC) platform offering automated bias, robustness, and privacy audits alongside centralized AI system inventories and EU AI Act readiness.
-
-
-
-- **[Credo AI](https://credo.ai)**  
-
-  AI governance and risk management suite providing customizable Policy Packs, automated technical risk assessments, model cards, and audit-ready compliance mapping to NIST AI RMF and ISO 42001.
-
-
-
-- **[ModelOp](https://modelop.com)**  
-
-  Enterprise AI governance and Model Risk Management (MRM) software automating lifecycle controls, risk scoring, approval workflows, and compliance monitoring across third-party and in-house models.
-
-
-
-- **[FairNow](https://fairnow.ai)**  
-
-  AI governance and risk management platform simplifying bias testing, regulatory compliance documentation, and continuous fairness monitoring for enterprise HR, financial, and operational AI.
-
-
-
-- **[Monitaur](https://monitaur.ai)**  
-
-  Model governance and assurance software delivering auditable policy enforcement, fairness/drift validation, and lifecycle documentation tailored for regulated industries like insurance and healthcare.
-
-
-
-- **[IBM watsonx.governance](https://ibm.com)**  
-
-  End-to-end AI governance toolkit automating risk monitoring, lineage capture, hallucination and bias detection, and regulatory compliance workflows across multi-vendor models.
-
-
-
-- **[Trustible](https://trustible.ai)**  
-
-  Responsible AI governance platform enabling organizations to inventory AI use cases, conduct algorithmic impact assessments, track evolving global AI regulations, and manage risk mitigations.
-
-
-
-- **[CalypsoAI](https://calypsoai.com)**  
-
-  Enterprise AI security and risk management platform pairing automated adversarial red-teaming and model validation with real-time inference guardrails and audit trails.
-
-
-
-- **[Protect AI](https://protectai.com)**  
-
-  MLSecOps and AI risk management suite delivering AI Bill of Materials (AI-BOM), model supply-chain vulnerability scanning, posture management, and runtime threat defense.
+| Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[IBM watsonx.governance](https://ibm.com)** | End-to-end AI governance toolkit automating risk monitoring, lineage capture, hallucination and bias detection, and regulatory compliance workflows across multi-vendor models. | Starts at $0.60/resource unit (Essential); Enterprise custom | Lite plan: Free forever up to 3 use cases, 1 inventory, 200 RUs | ~$62B+ IBM revenue / $200B+ market cap |
+| **[Zscaler AI Risk Management](https://zscaler.com)** | Enterprise AI visibility and risk management platform that discovers shadow AI usage, scores generative AI application risk, enforces real-time DLP/access controls, and audits compliance posture. | Starts at ~$72/user/yr (Essentials); up to $375+/user/yr | 30-day targeted add-on trial / custom enterprise demo | $3.35B FY26 revenue / ~$50B market cap |
+| **[Protect AI](https://protectai.com)** | MLSecOps and AI risk management suite (now Palo Alto Networks Prisma AIRS) delivering AI-BOM, model supply-chain vulnerability scanning, posture management, and runtime threat defense. | Credit-based / API runtime per 1B monthly tokens (Prisma AIRS) | Custom enterprise PoC & demo only (no public self-serve trial) | ~$700M acquisition by Palo Alto Networks (2025) |
+| **[CalypsoAI](https://calypsoai.com)** | Enterprise AI security and risk management platform (now F5 AI Guardrails / Red Team) pairing automated adversarial red-teaming with real-time inference guardrails and audit trails. | Starts at ~$100,000/yr (12-month enterprise contract) | Custom enterprise PoC & demo only (no public self-serve trial) | ~$180M acquisition by F5 (2025) / $10M–$19M est. ARR |
+| **[Credo AI](https://credo.ai)** | AI governance and risk management suite providing customizable Policy Packs, automated technical risk assessments, model cards, and audit-ready compliance mapping to NIST AI RMF and ISO 42001. | Starts at ~$25,000+/yr (scaled by AI use cases governed) | Custom enterprise pilot / PoC only (no public self-serve trial) | $41.3M raised / ~$4M–$8M est. ARR |
+| **[ModelOp](https://modelop.com)** | Enterprise AI governance and Model Risk Management (MRM) software automating lifecycle controls, risk scoring, approval workflows, and compliance monitoring across models. | Starts at ~$50,000+/yr (scaled by models & deployment) | Custom enterprise demo only (no public self-serve trial) | $17M raised / ~$5M–$50M est. revenue |
+| **[Monitaur](https://monitaur.ai)** | Model governance and assurance software delivering auditable policy enforcement, fairness/drift validation, and lifecycle documentation tailored for regulated industries. | Starts at ~$30,000+/yr (scaled by models monitored) | Custom enterprise demo only (no public self-serve trial) | $25M–$50M est. valuation / $1M–$3.4M est. ARR |
+| **[Holistic AI](https://holisticai.com)** | Enterprise AI governance, risk, and compliance (AI GRC) platform offering automated bias, robustness, and privacy audits alongside centralized AI system inventories and EU AI Act readiness. | Starts at ~$25,000+/yr (enterprise annual subscription) | Custom enterprise demo only (no public self-serve trial) | ~$8M–$13M est. ARR |
+| **[Trustible](https://trustible.ai)** | Responsible AI governance platform enabling organizations to inventory AI use cases, conduct algorithmic impact assessments, track global AI regulations, and manage risk mitigations. | Starts at ~$15,000+/yr (mid-market & enterprise annual) | Custom guided demo only (no public self-serve trial) | $7.69M raised (Seed-stage) |
+| **[FairNow](https://fairnow.ai)** | AI governance and risk management platform (acquired by AuditBoard) simplifying bias testing, regulatory compliance documentation, and continuous fairness monitoring. | Starts at ~$20,000+/yr (via AuditBoard enterprise suite) | Custom enterprise demo only (no public self-serve trial) | Acquired by AuditBoard (2025) / $3.5M seed |
 
 
 

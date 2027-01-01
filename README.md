@@ -1,3 +1,11 @@
+![Awesome AI Risk Management Banner](assets/banner.svg)
+
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
 # Awesome-AI-Risk-Management
 
 ## Top AI Risk Management Ecosystem
@@ -156,8 +164,16 @@ Star the repo if you find it useful!
 
 ## ⚠️ Disclaimer
 
-
-
 - This is a **community-curated** list — not exhaustive and not an endorsement.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-AI-Risk-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-AI-Risk-Management&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome AI Risk Management**! If you find this curated list helpful, please consider **starring ⭐, forking 🍴, and sharing** the repository with your team and community.
+
+☕ **[Sponsor / Buy me a coffee on GitHub](https://github.com/sponsors/ishandutta2007)**
 
 - Technical risk auditing and fairness metrics support regulatory compliance (EU AI Act, NIST AI RMF, ISO 42001), but organizations must pair automated tooling with human oversight, legal review, and continuous production monitoring.

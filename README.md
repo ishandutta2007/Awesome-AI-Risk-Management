@@ -63,117 +63,74 @@ The global AI governance, risk, and compliance (AI GRC) and model risk managemen
 
 ## Open-Source GitHub Projects
 
-
-
-- **[Credo AI Lens](https://github.com)**  
-
-  Open-source Python assessment framework that evaluates ML models and datasets for fairness, performance, privacy, and security risks while exporting structured governance evidence.
-
-
-
-- **[Microsoft Responsible AI Toolbox](https://github.com)**  
-
-  Comprehensive open-source suite integrating error analysis, model interpretability, causal inference, fairness assessment, and automated Responsible AI scorecards.
-
-
-
-- **[IBM AI Fairness 360 (AIF360)](https://github.com)**  
-
-  Extensible open-source toolkit providing 70+ fairness metrics and bias-mitigation algorithms to detect and remediate discriminatory outcomes across datasets and models.
-
-
-
-- **[Fairlearn](https://github.com)**  
-
-  Community-driven open-source Python library empowering data scientists and risk teams to assess demographic disparities and mitigate unfairness in machine learning systems.
-
-
-
-- **[IBM AI FactSheets 360](https://github.com)**  
-
-  Open-source methodology, schemas, and Python tooling for automatically capturing model lifecycle metadata, lineage, and risk governance facts into auditable AI FactSheets.
-
-
-
-- **[Giskard](https://github.com)**  
-
-  Open-source AI testing and risk scanning framework that detects bias, hallucinations, prompt injection, and data leakage in ML and LLM applications prior to deployment.
-
-
-
-- **[AI Verify (IMDA Singapore)](https://github.com)**  
-
-  Open-source AI governance testing framework and toolkit validating AI systems against internationally recognized ethical and technical principles with standardized reports.
-
-
-
-- **[VerifyML](https://github.com)**  
-
-  Open-source model risk governance framework extending Google's Model Card Toolkit with automated fairness, explainability, and compliance tests inside CI/CD pipelines.
-
-
-
-- **[Evidently AI](https://github.com)**  
-
-  Open-source ML and LLM observability framework generating interactive data drift, model degradation, and hallucination/quality evaluation reports for ongoing risk monitoring.
-
-
-
-- **[WhyLogs (WhyLabs)](https://github.com)**  
-
-  Lightweight open-source data and ML telemetry logging library enabling statistical profiling, drift detection, and constraint validation without exposing raw sensitive records.
-
-
-
-- **[Alibi Detect & Alibi Explain (Seldon)](https://github.com)**  
-
-  Open-source Python libraries dedicated to outlier, adversarial, and concept-drift detection alongside black-box and white-box model explainability for risk auditing.
-
-
-
-- **[SHAP (SHapley Additive exPlanations)](https://github.com)**  
-
-  Industry-standard open-source game-theoretic explainability library used by model risk management teams to audit feature contributions and validate model logic.
-
-
-
-- **[CISO Assistant (Intuitem)](https://github.com)**  
-
-  Self-hosted open-source GRC and risk management platform featuring built-in compliance frameworks for the EU AI Act, NIST AI RMF, and ISO/IEC 42001 alongside risk registers.
-
-
-
-- **[Eramba](https://github.com)**  
-
-  Open-source Governance, Risk, and Compliance (GRC) application supporting customizable risk registers, third-party vendor assessments, policy management, and audit workflows for AI systems.
-
-
-
-- **[MLflow Model Registry](https://github.com)**  
-
+- **[MLflow Model Registry](https://github.com/mlflow/mlflow)** [![GitHub stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
   Open-source MLOps registry serving as a central AI model inventory with version lineage, alias-based approval gates, evaluation artifact logging, and audit metadata.
 
+- **[SHAP (SHapley Additive exPlanations)](https://github.com/shap/shap)** [![GitHub stars](https://img.shields.io/github/stars/shap/shap?style=social&color=white)](https://github.com/shap/shap/stargazers)  
+  Industry-standard open-source game-theoretic explainability library used by model risk management teams to audit feature contributions and validate model logic.
 
+- **[Evidently AI](https://github.com/evidentlyai/evidently)** [![GitHub stars](https://img.shields.io/github/stars/evidentlyai/evidently?style=social&color=white)](https://github.com/evidentlyai/evidently/stargazers)  
+  Open-source ML and LLM observability framework generating interactive data drift, model degradation, and hallucination/quality evaluation reports for ongoing risk monitoring.
 
-- **[CycloneDX AI-BOM / ML-BOM](https://github.com)**  
+- **[Giskard](https://github.com/Giskard-AI/giskard)** [![GitHub stars](https://img.shields.io/github/stars/Giskard-AI/giskard?style=social&color=white)](https://github.com/Giskard-AI/giskard/stargazers)  
+  Open-source AI testing and risk scanning framework that detects bias, hallucinations, prompt injection, and data leakage in ML and LLM applications prior to deployment.
 
+- **[NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Guardrails?style=social&color=white)](https://github.com/NVIDIA/NeMo-Guardrails/stargazers)  
+  Open-source toolkit for adding programmable safety, topical, and security guardrails to LLM-based conversational systems.
+
+- **[Guardrails AI](https://github.com/guardrails-ai/guardrails)** [![GitHub stars](https://img.shields.io/github/stars/guardrails-ai/guardrails?style=social&color=white)](https://github.com/guardrails-ai/guardrails/stargazers)  
+  Open-source Python framework for adding structural, type, and quality risk validators to LLM outputs in production.
+
+- **[CISO Assistant (Intuitem)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
+  Self-hosted open-source GRC and risk management platform featuring built-in compliance frameworks for the EU AI Act, NIST AI RMF, and ISO/IEC 42001 alongside risk registers.
+
+- **[Deepchecks](https://github.com/deepchecks/deepchecks)** [![GitHub stars](https://img.shields.io/github/stars/deepchecks/deepchecks?style=social&color=white)](https://github.com/deepchecks/deepchecks/stargazers)  
+  Continuous validation suite for tabular, vision, and LLM pipelines covering data integrity, drift, and performance risks.
+
+- **[IBM AI Fairness 360 (AIF360)](https://github.com/Trusted-AI/AIF360)** [![GitHub stars](https://img.shields.io/github/stars/Trusted-AI/AIF360?style=social&color=white)](https://github.com/Trusted-AI/AIF360/stargazers)  
+  Extensible open-source toolkit providing 70+ fairness metrics and bias-mitigation algorithms to detect and remediate discriminatory outcomes across datasets and models.
+
+- **[WhyLogs (WhyLabs)](https://github.com/whylabs/whylogs)** [![GitHub stars](https://img.shields.io/github/stars/whylabs/whylogs?style=social&color=white)](https://github.com/whylabs/whylogs/stargazers)  
+  Lightweight open-source data and ML telemetry logging library enabling statistical profiling, drift detection, and constraint validation without exposing raw sensitive records.
+
+- **[Alibi Detect (Seldon)](https://github.com/SeldonIO/alibi-detect)** [![GitHub stars](https://img.shields.io/github/stars/SeldonIO/alibi-detect?style=social&color=white)](https://github.com/SeldonIO/alibi-detect/stargazers)  
+  Open-source Python library dedicated to outlier, adversarial, and concept-drift detection for model risk auditing.
+
+- **[Microsoft Responsible AI Toolbox](https://github.com/microsoft/responsible-ai-toolbox)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/responsible-ai-toolbox?style=social&color=white)](https://github.com/microsoft/responsible-ai-toolbox/stargazers)  
+  Comprehensive open-source suite integrating error analysis, model interpretability, causal inference, fairness assessment, and automated Responsible AI scorecards.
+
+- **[Fairlearn](https://github.com/fairlearn/fairlearn)** [![GitHub stars](https://img.shields.io/github/stars/fairlearn/fairlearn?style=social&color=white)](https://github.com/fairlearn/fairlearn/stargazers)  
+  Community-driven open-source Python library empowering data scientists and risk teams to assess demographic disparities and mitigate unfairness in machine learning systems.
+
+- **[LLM Guard (Protect AI)](https://github.com/protectai/llm-guard)** [![GitHub stars](https://img.shields.io/github/stars/protectai/llm-guard?style=social&color=white)](https://github.com/protectai/llm-guard/stargazers)  
+  Open-source security toolkit for sanitizing prompts, detecting PII/toxicity, and preventing prompt injection in LLM applications.
+
+- **[Aequitas](https://github.com/dssg/aequitas)** [![GitHub stars](https://img.shields.io/github/stars/dssg/aequitas?style=social&color=white)](https://github.com/dssg/aequitas/stargazers)  
+  Open-source bias and fairness audit toolkit for auditing machine learning models across demographic subgroups with actionable audit reports.
+
+- **[CycloneDX AI-BOM / ML-BOM](https://github.com/CycloneDX/specification)** [![GitHub stars](https://img.shields.io/github/stars/CycloneDX/specification?style=social&color=white)](https://github.com/CycloneDX/specification/stargazers)  
   Open-source OWASP standard and tooling ecosystem for cataloging AI models, training datasets, hyperparameters, and third-party dependencies in auditable machine-readable inventories.
 
+- **[AI Verify (IMDA Singapore)](https://github.com/aiverify-foundation/aiverify)** [![GitHub stars](https://img.shields.io/github/stars/aiverify-foundation/aiverify?style=social&color=white)](https://github.com/aiverify-foundation/aiverify/stargazers)  
+  Open-source AI governance testing framework and toolkit validating AI systems against internationally recognized ethical and technical principles with standardized reports.
 
+- **[Credo AI Lens](https://github.com/credo-ai/credoai_lens)** [![GitHub stars](https://img.shields.io/github/stars/credo-ai/credoai_lens?style=social&color=white)](https://github.com/credo-ai/credoai_lens/stargazers)  
+  Open-source Python assessment framework that evaluates ML models and datasets for fairness, performance, privacy, and security risks while exporting structured governance evidence.
+
+- **[Eramba](https://github.com/eramba)**  
+  Open-source Governance, Risk, and Compliance (GRC) application supporting customizable risk registers, third-party vendor assessments, policy management, and audit workflows for AI systems.
+
+- **[IBM AI FactSheets 360](https://github.com/IBM/AIF360)**  
+  Open-source methodology, schemas, and Python tooling for automatically capturing model lifecycle metadata, lineage, and risk governance facts into auditable AI FactSheets.
+
+- **[VerifyML](https://github.com/cylynx/verifyml)** [![GitHub stars](https://img.shields.io/github/stars/cylynx/verifyml?style=social&color=white)](https://github.com/cylynx/verifyml/stargazers)  
+  Open-source model risk governance framework extending Google's Model Card Toolkit with automated fairness, explainability, and compliance tests inside CI/CD pipelines.
 
 ### Additional Strong Open-Source Options
 
-
-
-- **[Google Model Card Toolkit](https://github.com)** for automating standardized model card generation with dataset and fairness metrics.
-
-- **[Dalex](https://github.com)** for model-agnostic explainability, fairness auditing, and interactive model risk exploration in Python and R.
-
-- **[Aequitas](https://github.com)** for auditing machine learning models for bias and fairness across demographic subgroups with actionable audit reports.
-
-- **[Deepchecks](https://github.com)** for continuous validation of tabular, vision, and LLM pipelines covering data integrity, drift, and performance risks.
-
-- **[NIST AI RMF Playbook & Resources](https://github.com)** for structured open risk-management profiles, crosswalks, and governance controls.
+- **[Google Model Card Toolkit](https://github.com/tensorflow/model-card-toolkit)** [![GitHub stars](https://img.shields.io/github/stars/tensorflow/model-card-toolkit?style=social&color=white)](https://github.com/tensorflow/model-card-toolkit/stargazers) for automating standardized model card generation with dataset and fairness metrics.
+- **[Dalex](https://github.com/ModelOriented/DALEX)** [![GitHub stars](https://img.shields.io/github/stars/ModelOriented/DALEX?style=social&color=white)](https://github.com/ModelOriented/DALEX/stargazers) for model-agnostic explainability, fairness auditing, and interactive model risk exploration in Python and R.
+- **[NIST AI RMF Playbook & Resources](https://github.com/usnistgov/ai-rmf)** for structured open risk-management profiles, crosswalks, and governance controls.
 
 
 
